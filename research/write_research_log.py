@@ -192,7 +192,8 @@ def main():
         add("| id | reason | batch |")
         add("| --- | --- | --- |")
         for row in rejected:
-            add(f"| `{row['id']}` | {row['reason']} | {row['_batch']} |")
+            batch = row.get("_batch") or row.get("batch") or ""
+            add(f"| `{row['id']}` | {row['reason']} | {batch} |")
     else:
         add("None. Every drafted record passed the gate.")
     add("")
