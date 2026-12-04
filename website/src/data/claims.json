@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-10-29",
-  "note": "Entries compiled 2026-10-29 from published fact-checks by Alt News, Newschecker, India Today Fact Check, The Quint WebQoof, BOOM, Factly, AFP Fact Check, PolitiFact and Reuters, plus institutional sources (WHO, ICNIRP, NASA). Each newly added record was written from the original article, and its conclusion quote was checked verbatim against the text fetched on 2026-10-29. AFP and Reuters block automated fetchers, so their entries predate this review and were left unchanged. Extend weekly via the workflow on the dashboard.",
+  "last_updated": "2026-11-18",
+  "note": "Entries compiled 2026-10-29 and refreshed 2026-11-18 from published fact-checks by Alt News, Newschecker, India Today Fact Check, The Quint WebQoof, BOOM, Factly, AFP Fact Check, PolitiFact, FactCheck.org and Reuters, plus institutional sources (WHO, ICNIRP, NASA). Each newly added record was written from the original article, and its conclusion quote was checked verbatim against the text fetched on the day it was added (2026-10-29 or 2026-11-18). AFP and Reuters block automated fetchers, so their entries predate this review and were left unchanged. Extend weekly via the workflow on the dashboard.",
   "claims": [
     {
       "id": "us-voting-machines-old-clips-2026",
@@ -2325,6 +2325,510 @@
           "source": "Newschecker",
           "title": "Old Video Falsely Shared As Car Rally In Support Of Gurugram Hit-and-Run Accused",
           "url": "https://newschecker.in/fact-check/old-video-falsely-shared-as-car-rally-in-support-of-gurugram-hit-and-run-accused/"
+        }
+      ]
+    },
+    {
+      "id": "sonia-gandhi-memoir-sold-by-kg-ai-video",
+      "claim": "A video shows copies of Sonia Gandhi's memoir 'Belonging: A Journey of Love' being sold by the kilogram at a roadside second-hand book stall in Mumbai's Fort area.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Newschecker reported on 17 November 2026 that no credible media report corroborated the sale of the memoir by weight in Mumbai, that book titles inside the clip turn into unreadable or shifting text, and that the footage matched uploads from a Facebook account carrying an 'AI content' label on some videos. Hive Moderation scored the opening frame as 97.5% likely AI-generated, Sightengine returned a 'likely AI-generated' verdict and NVIDIA's detector classified the clip as synthetic, while a The Hindu report of 17 November 2026 quoted HarperCollins India's chief executive saying the book had sold more than two lakh copies within a week of release.",
+      "original_source": "Posts on X and Facebook sharing the clip",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (Maharashtra)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "AI-Generated Video Falsely Shows Sonia Gandhi's Memoir Being Sold By The Kg At Mumbai Roadside Stall",
+          "url": "https://newschecker.in/fact-check/ai-generated-video-sonia-gandhi-memoir-sold-by-the-kg-mumbai-roadside-stall/"
+        }
+      ]
+    },
+    {
+      "id": "akhilesh-yadav-slowed-clip-shared-as-drunk",
+      "claim": "A video shows Samajwadi Party chief Akhilesh Yadav speaking to reporters while under the influence of alcohol.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Newschecker matched the viral clip to a longer press interaction of 19 August 2026 carried on the Samajwadi Party's Facebook page, on Bharat Samachar's account and by IANS and PTI, in which Yadav speaks at his usual pace after a Bhagwat Katha in Lucknow; playing the original at 0.75x speed reproduced the viral audio, showing the footage had been slowed down. BOOM published the same finding on 16 November 2026.",
+      "original_source": "Posts on X, Facebook and WhatsApp",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (Uttar Pradesh)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Was Akhilesh Yadav 'Drunk' While Speaking To Media? Here's The Truth Behind Viral Clip",
+          "url": "https://newschecker.in/fact-check/was-akhilesh-yadav-drunk-while-speaking-to-media-heres-the-truth-behind-viral-clip/"
+        }
+      ]
+    },
+    {
+      "id": "ajman-market-fire-shared-as-iranian-attack-on-dubai",
+      "claim": "A video of a nighttime explosion shows an Iranian attack on Dubai.",
+      "status": "false",
+      "category": "world",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Newschecker found on 17 November 2026 that the footage shows an old fire that broke out at a market in Ajman, UAE, in 2020, and that Newschecker had already fact-checked the same clip in an article published on 19 March 2026 before it recirculated.",
+      "original_source": "Posts on X",
+      "fact_checker": "Newschecker",
+      "geo_scope": "United Arab Emirates / Iran",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Old Video From Ajman Market Fire Falsely Shared As Iranian Attack On Dubai",
+          "url": "https://newschecker.in/fact-check/old-video-from-ajman-market-fire-falsely-shared-as-iranian-attack-on-dubai/"
+        }
+      ]
+    },
+    {
+      "id": "chandra-shekhar-azad-rss-uniform-ai-photo",
+      "claim": "An old photograph shows Aazad Samaj Party (Kanshi Ram) chief Chandra Shekhar Azad wearing a Rashtriya Swayamsevak Sangh uniform.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "BOOM found visual inconsistencies in the image and reported on 17 November 2026 that AI-detection tools indicated it had been generated or edited using OpenAI tools, so no such photograph exists. The post circulated after journalist Swati Chaturvedi said on a News 24 discussion that Azad had been associated with the ABVP, citing a 2017 Quint interview; Azad denied any connection with the ABVP or the RSS, and the ABVP publicly denied any association with him.",
+      "original_source": "Posts on X with Hindi-language captions",
+      "fact_checker": "BOOM",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Photo Of Chandra Shekhar Azad In RSS Uniform Is AI-Generated",
+          "url": "https://www.boomlive.in/fact-check/photo-of-chandra-shekhar-azad-in-rss-uniform-is-ai-generated-32506"
+        }
+      ]
+    },
+    {
+      "id": "dhaka-restaurant-video-shared-as-rss-attack-in-bengal",
+      "claim": "A video shows RSS activists vandalising a restaurant in West Bengal after being served chicken and being asked to pay the bill.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News traced the 25-second clip on 16 November 2026 to the Durbin Bangla restaurant in Mohakhali, Dhaka, where the disturbance was filmed on 13 November, and found no connection to West Bengal or to the RSS; the post it checked drew 106,700 views and over 2,000 reshares. Newschecker independently linked the same footage to Bangladeshi coverage of college students vandalising the restaurant after a seating dispute.",
+      "original_source": "X posts with Hindi-language overlay text",
+      "fact_checker": "Alt News",
+      "geo_scope": "Bangladesh / India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Bangladesh video falsely viral as RSS workers vandalising restaurant in West Bengal",
+          "url": "https://www.altnews.in/bangladesh-video-falsely-viral-as-rss-workers-vandalising-restaurant-in-west-bengal/"
+        }
+      ]
+    },
+    {
+      "id": "sushant-singh-interview-doctored-as-pravin-sawhney",
+      "claim": "An interview shows retired Army officer and journalist Pravin Sawhney calling the Kulgam attack and earlier counter-terrorism operations false flag operations.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Following the 11 November 2026 attack on a CRPF checkpoint in Kulgam, Alt News identified the person on screen as columnist Sushant Singh, not retired Army officer Pravin Sawhney, and traced the visuals to a 2025 interview by The Wire in which the interviewer raises false flag operations such as Balakot and Pahalgam. Singh took to X on 13 November to say the clip was AI-generated and that users had also misidentified him. Newschecker reported that Hive Moderation scored the audio as 98% likely AI-generated, with Detect Video AI and the Hiya Deepfake Voice Detector also flagging manipulation.",
+      "original_source": "Posts on X including by aggregator and parody handles",
+      "fact_checker": "Alt News",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "'False flag operations': Columnist Sushant Singh's video doctored with AI; Singh misidentified as Pravin Sawhney",
+          "url": "https://www.altnews.in/false-flag-operations-columnist-sushant-singhs-video-doctored-with-ai-singh-misidentified-as-pravin-sawhney/"
+        }
+      ]
+    },
+    {
+      "id": "kushtia-schoolgirl-stabbing-false-communal-claim",
+      "claim": "CCTV footage shows a Jamaat youth leader stabbing a Hindu schoolgirl in Dhaka, Bangladesh.",
+      "status": "false",
+      "category": "communal",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Newschecker reverse searched the CCTV clip on 13 November 2026 to Eastern Eye News footage of an attack on a 16-year-old Class 10 student in Kushtia, and to The Daily Sun and The Daily Star reports of 9 November naming the accused as Emon, son of Abbas Uddin of Patikabari. The reports identify the victim as Muslim, and the officer-in-charge of Kushtia Model Police Station told Newschecker there was no communal angle and that both young people are Muslims; The Business Standard reported the arrest. India Today Fact Check reached the same conclusion and named the victim as Zakia Sultana. Newschecker withheld the minor's identity.",
+      "original_source": "Social media posts and WhatsApp forwards",
+      "fact_checker": "Newschecker",
+      "geo_scope": "Bangladesh / India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Viral Video Falsely Claims To Show Muslim Stabbing Hindu Girl In Bangladesh",
+          "url": "https://newschecker.in/fact-check/viral-video-falsely-claims-to-show-muslim-stabbing-hindu-girl-in-bangladesh/"
+        }
+      ]
+    },
+    {
+      "id": "jaac-london-protest-embassy-image-ai",
+      "claim": "An image shows the Indian Embassy counsellor at the Joint Awami Action Committee protest outside Pakistan's High Commission in London.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "The Quint WebQoof ran reverse image and keyword searches on 13 November 2026, found no credible report carrying the picture, and compared it with photographs of officials of the same name, including the first secretary for trade at the High Commission of India in London and a Delhi NDMC education director, none of whom resemble the man in the image. It concluded the picture was made or edited with OpenAI. BOOM separately reported on 12 November that the image of the embassy counsellor at the anti-Pakistan protest was digitally altered.",
+      "original_source": "Posts on X and Facebook",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "United Kingdom / India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "Image of Indian Embassy Counsellor at JAAC Protest in London Is AI-Generated",
+          "url": "https://www.thequint.com/news/webqoof/image-of-indian-embassy-counsellor-at-jaac-protest-in-london-is-ai-generated-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "tripura-bsf-attack-bulldozer-video-from-bangladesh",
+      "claim": "A video shows the Tripura administration using a bulldozer against the accused in the attack on BSF personnel in Sepahijala.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "The Quint WebQoof traced the clip on 11 November 2026, through a Bangla Post watermark and an on-screen location reference, to Daily Bangla Post's Facebook video uploaded on 17 August 2026 showing a shop demolished during an eviction in Diabari, Dhaka, which predates the Tripura BSF attack. BOOM independently reported on 6 November that the same footage was from Bangladesh and unrelated to action against the accused.",
+      "original_source": "Posts on X and Facebook",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India (Tripura)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "This Video Doesn't Show Bulldozer Action Against Accused in Tripura BSF Attack",
+          "url": "https://www.thequint.com/news/webqoof/video-doesnt-show-bulldozer-action-against-accused-in-tripura-bsf-attack-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "kali-puja-pandal-fire-shared-as-bangladesh",
+      "claim": "A video shows a Kali Puja mandap catching fire in Jashore, Bangladesh, raising questions about whether minorities can worship freely there.",
+      "status": "false",
+      "category": "communal",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "The Quint WebQoof matched the footage on 11 November 2026 to Samachar Ei Samay coverage and a Times of India report of a fire that destroyed a Kali Puja pandal at Kalibazar in Yashoda, East Midnapore, West Bengal on 7 November 2026, hours before its inauguration, with the roughly Rs 30 lakh structure reported reduced to ashes. Those reports left the cause undetermined, and no Bangladeshi incident matching the video was found.",
+      "original_source": "X posts with hashtag captions",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India (West Bengal) / Bangladesh",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "Video of Puja Pandal on Fire in West Bengal Falsely Claimed To Show Bangladesh",
+          "url": "https://www.thequint.com/news/webqoof/video-of-puja-pandal-on-fire-in-west-bengal-falsely-claimed-to-show-bangladesh-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "rajnath-singh-army-morale-deepfake",
+      "claim": "A video shows defence minister Rajnath Singh telling Army personnel that morale is low among the Indian Army.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "The Quint WebQoof located the original ANI visuals of Singh addressing Indian Army personnel at the Sherathang War Memorial in Sikkim on the occasion of Diwali, in which he extends festival greetings to soldiers and their families and speaks of the sacrifice made to protect the country's security and sovereignty. It found no mention of low morale in the original footage and identified the viral audio as a deepfake.",
+      "original_source": "Posts on Facebook and X",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India (Sikkim)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "Video of Rajnath Singh Talking About 'Low Morale' in Indian Army Is a Deepfake",
+          "url": "https://www.thequint.com/news/webqoof/rajnath-singh-saying-morale-is-low-among-indian-army-is-a-deepfake-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "milton-ontario-fire-shared-as-diwali-blaze",
+      "claim": "A video of a large fire shows Diwali celebrations causing a major blaze in Milton, Ontario.",
+      "status": "false",
+      "category": "world",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "India Today Fact Check found on 10 November 2026 that Halton Regional Police Service's 9 November release charged three 14-year-old boys from the Milton area with one count each of breaking and entering and arson at an abandoned building at 700 Main Street East, once occupied by a Habitat for Humanity ReStore and a RONA store, with no one inside and residents nearby evacuated as a precaution. CBC, CHCH News and a Canadian Press fact-check gave the same account and none linked the fire to Diwali or fireworks; The Quint WebQoof reached the same conclusion on 13 November.",
+      "original_source": "Social media posts after Diwali 2026",
+      "fact_checker": "India Today Fact Check",
+      "geo_scope": "Canada (Ontario)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "India Today Fact Check",
+          "title": "Fact Check: Diwali celebrations caused huge fire in Canada? Here's what police said",
+          "url": "https://www.indiatoday.in/fact-check/story/milton-canada-fire-fact-check-police-rule-out-diwali-link-3036265-2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang-affair-photos-misidentified",
+      "claim": "Photos show Nvidia CEO Jensen Huang signing the top of the woman described as the Chinese spy he had an affair with, and the same woman in a red gown.",
+      "status": "false",
+      "category": "world",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "India Today Fact Check traced the first photograph on 10 November 2026 to a South China Morning Post report of 5 June 2024 describing Huang autographing a female fan's top at Computex 2024 in Taipei on 4 June 2024, with the fan's own Instagram story posted the same day, and found the second image of a woman in a red gown was either generated or manipulated using AI. Neither photograph shows the person named in the viral posts.",
+      "original_source": "Posts on X",
+      "fact_checker": "India Today Fact Check",
+      "geo_scope": "Global",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "India Today Fact Check",
+          "title": "Jensen Huang affair fact check: Viral Alice Huang photos are misidentified",
+          "url": "https://www.indiatoday.in/fact-check/story/jensen-huang-affair-fact-check-viral-alice-huang-photos-misidentified-3036380-2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "jagannath-university-speech-shared-as-diwali-ban",
+      "claim": "A video shows Jagannath University student leaders declaring Diwali a form of Hindutva aggression that they will not allow to be celebrated on campus.",
+      "status": "false",
+      "category": "communal",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News located on 10 November 2026 a livestreamed recording of the meeting at which the Bangla remarks were made and found no mention of Diwali; the speech concerns the controversial beef festival held on the Jagannath University campus in Dhaka in October. Alt News also reported that Kali Puja was held on the campus that year, as in previous years, with student participation.",
+      "original_source": "X posts with English-language captions",
+      "fact_checker": "Alt News",
+      "geo_scope": "Bangladesh",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Video from Bangladesh related to Jagannath University beef fest falsely viral as threat against Diwali",
+          "url": "https://www.altnews.in/video-from-bangladesh-related-to-jagannath-university-beef-fest-falsely-viral-as-threat-against-diwali/"
+        }
+      ]
+    },
+    {
+      "id": "lavrov-india-remarks-deepfake",
+      "claim": "A video shows Russian foreign minister Sergey Lavrov saying India is only a commercial and oil-trading partner with no right to advise Russia on its foreign policy.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News reported on 6 November 2026 that Lavrov's movements in the clip look unnatural and out of sync with the audio, and traced it to an M World YouTube video of 31 October 2026, also posted by DW News, in which he disputes Ukrainian reports that Vladimir Putin refused to meet Volodymyr Zelenskyy; the Russian Embassy in India account and the Union external affairs ministry's MEA Fact Check account both flagged the viral clip, and Prashant Bhushan deleted his post after sharing it. BOOM examined the livestream and transcript of Lavrov's press conference after the G20 foreign ministers' meeting in Atlanta on 30 October 2026, found no remarks about India, and reported that Hive's AI detector and Resemble AI's voice detector flagged the video as AI-manipulated; BOOM also debunked a second deepfake putting a disparaging remark about the Russian minister in the mouth of minister S. Jaishankar.",
+      "original_source": "Posts on X, including by a Supreme Court advocate and political commentators",
+      "fact_checker": "Alt News",
+      "geo_scope": "Russia / India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Russian foreign minister Sergey Lavrov dismissed India's diplomatic standing? No, viral video is a deepfake",
+          "url": "https://www.altnews.in/russian-foreign-minister-sergey-lavrov-dismissed-indias-diplomatic-standing-no-viral-video-is-a-deepfake/"
+        }
+      ]
+    },
+    {
+      "id": "jordan-parliament-prayer-video-shared-as-knesset",
+      "claim": "A video shows Muslim members of the Israeli Knesset offering congregational prayers inside the parliament's main chamber.",
+      "status": "false",
+      "category": "religion",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "BOOM broke the 22-second clip into keyframes on 6 November 2026 and matched the chamber's interior to 2026 coverage by Anadolu Agency and to a 3 November 2026 report by Jordanian outlet Roya News, finding that the visuals show Jordanian MPs praying inside the Jordanian parliament ahead of a session to elect its permanent bureau. It found no evidence connecting the footage to Israel's Knesset.",
+      "original_source": "Post by a verified X account",
+      "fact_checker": "BOOM",
+      "geo_scope": "Jordan / Israel",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Video Does Not Show Muslims Offering Prayers Inside The Israeli Knesset",
+          "url": "https://www.boomlive.in/fact-check/video-does-not-show-muslims-offering-prayers-inside-the-israeli-knesset-32479"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-bullet-train-video-shared-as-india",
+      "claim": "A video shows the first bullet train coaches for India's Mumbai-Ahmedabad route arriving in Mumbai from Japan.",
+      "status": "false",
+      "category": "society",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "India Today Fact Check traced the footage on 6 November 2026 to CTi News visuals carried by Yahoo News Taiwan on 16 August 2026, and reported again by Focus Taiwan, showing Taiwan High Speed Rail's new N700ST trainset arriving at Kaohsiung Port on the evening of 15 August 2026 for assembly at the Yanchao plant. It also noted that India's first bullet train is being built at BEML's Bengaluru facility, with the Mumbai-Ahmedabad run scheduled to begin on 15 August 2027.",
+      "original_source": "Posts on X and WhatsApp",
+      "fact_checker": "India Today Fact Check",
+      "geo_scope": "India / Taiwan",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "India Today Fact Check",
+          "title": "Viral bullet train video fact check: Taiwan's N700ST misidentified as India's",
+          "url": "https://www.indiatoday.in/fact-check/story/viral-bullet-train-video-fact-check-taiwan-n700st-not-india-3033768-2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "rahul-gandhi-pollution-vote-theft-clip-cropped",
+      "claim": "A clip of Rahul Gandhi at Delhi's Ramlila Maidan on 1 November 2026 shows him blaming the capital's pollution on vote theft.",
+      "status": "misleading",
+      "category": "politics",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "BOOM found on 3 November 2026 that the circulating eight-second clip is a crop of a 2025 video in which Rahul Gandhi criticises the BJP-led government's administrative record and alleges it remains in power through vote theft, and that the re-captioned version removes the sentences around the words about pollution. The original address is not from the 1 November 2026 Ramlila Maidan event.",
+      "why_misleading": "The audio is genuine but from a 2025 speech; cropped and re-captioned, it makes Gandhi appear to blame Delhi's air quality on vote theft at the November 2026 rally.",
+      "original_source": "Instagram and X posts by a news channel",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (Delhi)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Old, Cropped Video Peddled As Rahul Gandhi Blaming Vote Theft For Pollution",
+          "url": "https://www.boomlive.in/fact-check/old-cropped-video-peddled-as-rahul-gandhi-blaming-vote-theft-for-pollution-32468"
+        }
+      ]
+    },
+    {
+      "id": "bhagwant-mann-intoxicated-deepfake",
+      "claim": "A video shows Punjab chief minister Bhagwant Mann heavily intoxicated and behaving erratically in public.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "BOOM traced the framing and gestures on 2 November 2026 to a Facebook video posted by the page Jalandharsadda on 26 May 2017, which shows a different man in the same setting with bystanders who are clearly visible in the original but blurred out in the viral version. It concluded that Mann's face had been swapped onto the older footage and reported that AI-detection tools flagged signs of manipulation.",
+      "original_source": "Posts on X and Instagram",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (Punjab)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Deepfake Shows Punjab CM Bhagwant Mann Intoxicated",
+          "url": "https://www.boomlive.in/fact-check/deepfake-falsely-shows-punjab-cm-bhagwant-mann-intoxicated-32462"
+        }
+      ]
+    },
+    {
+      "id": "mps-gst-exemption-cars-air-conditioners",
+      "claim": "A list of MP 'freebies' shows Members of Parliament do not pay GST on cars, air conditioners or air tickets.",
+      "status": "misleading",
+      "category": "finance",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "The Quint WebQoof checked the Parliament of India documents setting out MPs' salaries, allowances and amenities and found that none specifies a GST exemption or free provision for cars and air conditioners, while the free air and rail journeys MPs may claim are capped; it rated the graphic partly misleading. NHAI's own post confirms the toll exemption for MPs. Factly had published the same finding on 2 November 2026, and the Parliament documents describe entitlement to one AC first-class or executive journey per trip to attend a session plus a limited annual quota.",
+      "why_misleading": "MPs do receive travel and other entitlements, but the graphic overstates them: free air travel is capped and no rule removes GST on cars, air conditioners or tickets.",
+      "original_source": "Viral graphics on social media",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "Are MPs Exempt From Paying GST on Cars, ACs? No, Claim Is Misleading",
+          "url": "https://www.thequint.com/news/webqoof/mp-exempt-from-paying-gst-on-car-ac-misleading-claim-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "florida-pfizer-moderna-mortality-study",
+      "claim": "A Florida state analysis proves the Pfizer COVID-19 vaccine was dangerous and caused deaths compared with Moderna.",
+      "status": "misleading",
+      "category": "health",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "FactCheck.org examined on 12 November 2026 the analysis of Florida data published in Global Epidemiology on 4 November 2026, largely by Florida Department of Health researchers, which reported that adults receiving a first Pfizer dose had a 40% higher risk of dying from any cause within a year than Moderna recipients, along with higher relative risks of COVID-19 and cardiovascular death. It found the study compares only vaccinated people with each other, never with the unvaccinated, cannot show that Pfizer caused those deaths, and itself lists greater effectiveness of Moderna against COVID-19 as one possible explanation; previous research has not found that either vaccine increases mortality.",
+      "why_misleading": "A relative difference between two vaccines in one state's records is presented as proof that one vaccine caused deaths; the design cannot measure vaccine-versus-unvaccinated risk or establish causation.",
+      "original_source": "Statements by Florida's surgeon general and social media posts",
+      "fact_checker": "FactCheck.org",
+      "geo_scope": "United States",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "FactCheck.org",
+          "title": "Florida's Surgeon General Spins State COVID-19 Vaccine Comparison Study",
+          "url": "https://www.factcheck.org/2026/11/floridas-surgeon-general-spins-state-covid-19-vaccine-comparison-study/"
+        }
+      ]
+    },
+    {
+      "id": "akhilesh-yadav-red-turban-reported-as-saffron",
+      "claim": "Reports and a BJP post say Akhilesh Yadav removed his red cap and tied a saffron turban at a Lucknow press meet ahead of the Uttar Pradesh election.",
+      "status": "misleading",
+      "category": "society",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News reviewed video of the 26 October 2026 press conference in Lucknow from several outlets on 31 October 2026 and found that the headgear tied on Akhilesh Yadav was red, not saffron, and that he did not first remove a red cap. The description circulated by ANI on Facebook and Instagram and by NDTV, ABP Live News, Times Now Navbharat, NewsX Live, Prabhat Khabar, Nai Duniya and the BJP's official handle was therefore inaccurate about the colour of the turban.",
+      "why_misleading": "A turban was tied on Yadav at the event, but footage shows it was red; reporting it as saffron attaches a political meaning to the gesture that the visuals do not support.",
+      "original_source": "Reports by ANI, NDTV, ABP Live News, Times Now Navbharat, NewsX Live, Nai Duniya, Prabhat Khabar and the BJP's X handle",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Uttar Pradesh)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Media misreport: Akhilesh Yadav put on a red turban at Lucknow press meet, not saffron",
+          "url": "https://www.altnews.in/media-misreport-ani-ndtv-times-now-navbharat-falsely-claim-akhilesh-yadav-wears-saffron-turban/"
+        }
+      ]
+    },
+    {
+      "id": "piyush-goyal-varanasi-crowd-image-called-old",
+      "claim": "The crowd image Union minister Piyush Goyal posted from the Varanasi air show is an older photograph recycled from a different event.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News compared the photograph on 29 October 2026 with videos of the Air Force Aerial Display-2026 in Varanasi on 25 October 2026 published by news outlets and in a YouTube vlog, and found the size of the crowd and the location match Goyal's post, so the image is not old. Goyal had shared it with the claim that about 10 lakh people gathered at the ghats before the prime minister's arrival; Alt News did not verify that headcount.",
+      "original_source": "Social media posts challenging a minister's X post",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Uttar Pradesh)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "No, image posted by Piyush Goyal of crowd at Air Force event in Varanasi is not old",
+          "url": "https://www.altnews.in/no-image-posted-by-piyush-goyal-of-crowd-at-air-force-event-in-varanasi-is-not-old/"
+        }
+      ]
+    },
+    {
+      "id": "west-bengal-police-firecracker-post-deleted",
+      "claim": "West Bengal Police put up a Diwali poster asking people to celebrate without firecrackers and removed it within hours.",
+      "status": "verified",
+      "category": "environment",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Alt News recorded on 5 November 2026 that the force posted an AI-generated poster at 8:29 am showing a stray dog and two cats sheltering from firecrackers with the line 'Please celebrate responsibly. It's our Diwali too!', and that the post was taken down within three hours, with an archived copy available. Alt News noted the removal followed comments alleging bias against Hindu festivals, and that the force's own Diwali awareness posts from 2024 and 2025 remain online; Delhi Police and the Mumbai civic body had withdrawn similar material.",
+      "original_source": "X post by the official West Bengal Police handle",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (West Bengal)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "West Bengal Police deletes firecracker awareness post within hours of sharing it",
+          "url": "https://www.altnews.in/west-bengal-police-deletes-firecracker-awareness-post-within-hours-of-sharing-it/"
+        }
+      ]
+    },
+    {
+      "id": "sialkot-land-dispute-video-shared-as-bangladesh-communal-attack",
+      "claim": "A video of a man dragging a woman by her hair shows a Muslim man assaulting a Hindu woman in Bangladesh.",
+      "status": "false",
+      "category": "communal",
+      "added_date": "2026-11-18",
+      "review_date": "2026-11-18",
+      "explanation": "Newschecker found on 12 November 2026 that the same footage appears in a post of 31 March 2024 whose comments carry the official reply of Punjab Police, Pakistan, stating that the incident took place in Sialkot in January 2022 and that those involved were arrested, with police updates of 9 and 10 January 2022 reporting ten arrests. Contemporaneous Geo TV and Dawn reports name the woman as Munawar Kanwal of Pura Kalan Tehsil in Sialkot district and attribute the assault to a land dispute, with no communal motive reported.",
+      "original_source": "Social media posts with English-language captions",
+      "fact_checker": "Newschecker",
+      "geo_scope": "Pakistan / Bangladesh",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Old Video Of Land Dispute In Pakistan Falsely Shared As Communal Incident In Bangladesh",
+          "url": "https://newschecker.in/fact-check/old-video-of-land-dispute-in-pakistan-falsely-shared-as-communal-incident-in-bangladesh/"
         }
       ]
     }
