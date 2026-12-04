@@ -58,7 +58,7 @@ CATEGORIES = {
 }
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{3,79}$")
-TODAY = "2026-11-18"
+TODAY = "2026-12-04"
 QUOTE_FOLD = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", "…": "..."})
 
 

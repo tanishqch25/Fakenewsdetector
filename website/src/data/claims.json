@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-18",
-  "note": "Entries compiled 2026-10-29 and refreshed 2026-11-18 from published fact-checks by Alt News, Newschecker, India Today Fact Check, The Quint WebQoof, BOOM, Factly, AFP Fact Check, PolitiFact, FactCheck.org and Reuters, plus institutional sources (WHO, ICNIRP, NASA). Each newly added record was written from the original article, and its conclusion quote was checked verbatim against the text fetched on the day it was added (2026-10-29 or 2026-11-18). AFP and Reuters block automated fetchers, so their entries predate this review and were left unchanged. Extend weekly via the workflow on the dashboard.",
+  "last_updated": "2026-12-04",
+  "note": "Entries compiled 2026-10-29 and refreshed 2026-11-18 and 2026-12-04 from published fact-checks by Alt News, Newschecker, India Today Fact Check, The Quint WebQoof, BOOM, Factly, AFP Fact Check, PolitiFact, FactCheck.org and Reuters, plus institutional sources (WHO, ICNIRP, NASA). Each newly added record was written from the original article, and its conclusion quote was checked verbatim against the text fetched on the day it was added (2026-10-29, 2026-11-18 or 2026-12-04). AFP and Reuters block automated fetchers, so their entries predate this review and were left unchanged. Extend weekly via the workflow on the dashboard.",
   "claims": [
     {
       "id": "us-voting-machines-old-clips-2026",
@@ -2829,6 +2829,510 @@
           "source": "Newschecker",
           "title": "Old Video Of Land Dispute In Pakistan Falsely Shared As Communal Incident In Bangladesh",
           "url": "https://newschecker.in/fact-check/old-video-of-land-dispute-in-pakistan-falsely-shared-as-communal-incident-in-bangladesh/"
+        }
+      ]
+    },
+    {
+      "id": "muzaffarpur-scripted-father-daughter-video",
+      "claim": "A video shows a father in Muzaffarpur, Bihar confronting his daughter after catching her meeting a young man under the pretext of attending coaching classes.",
+      "status": "false",
+      "category": "society",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News traced the 56-second clip to the Instagram accounts of content creators based in Bihar who said it was a scene from a public-awareness play: one of them posted an interview with the man and young woman in the clip, and the account of the actor playing the young man carries behind-the-scenes footage of the same shoot.",
+      "original_source": "Posts on X and Facebook",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Bihar)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Scripted video falsely viral as distressed father confronting “spoilt” daughter in Bihar",
+          "url": "https://www.altnews.in/scripted-video-falsely-viral-as-distressed-father-confronting-spoilt-daughter-in-bihar"
+        }
+      ]
+    },
+    {
+      "id": "scripted-video-condom-resale-claim",
+      "claim": "A video shows a woman and her school-going daughter collecting used condoms to resell to medical stores.",
+      "status": "false",
+      "category": "society",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News found a disclaimer lasting about a second at the 0:27 mark of the seven-minute clip stating it was for entertainment purposes only, and traced the footage to Vikash Pandey, an actor based in Muzaffarpur who uploaded it on 28 November 2026 among several similar scripted videos described on his page as fictional.",
+      "original_source": "Posts on X",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Bihar)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Viral video showing woman, minor daughter collecting used condoms to resell is scripted",
+          "url": "https://www.altnews.in/viral-video-showing-woman-minor-daughter-collecting-used-condoms-to-resell-is-scripted"
+        }
+      ]
+    },
+    {
+      "id": "amit-shah-kathmullah-rajya-sabha-speech",
+      "claim": "Union home minister Amit Shah used the derogatory term 'Kathmullah' for Muslims during his Rajya Sabha speech on 3 December 2026.",
+      "status": "verified",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News located the remark between the 27:39 and 28:30 marks of the speech posted on Shah's official YouTube channel, delivered during the discussion on the Delimitation Bill and the 132nd Constitution Amendment Bill while referring to the 1985 Shah Bano judgment. Sansad TV footage shows BJP members cheering and gives no indication that the chairman censured him; Congress MP Gaurav Gogoi called the language unparliamentary.",
+      "original_source": "Clips from the Rajya Sabha broadcast",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (New Delhi)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Amit Shah uses anti-Muslim slur ‘Kathmullah’ in Rajya Sabha speech; BJP MPs cheer",
+          "url": "https://www.altnews.in/amit-shah-uses-anti-muslim-slur-kathmullah-in-rajya-sabha-speech-bjp-mps-cheer"
+        }
+      ]
+    },
+    {
+      "id": "anant-singh-wedding-cash-video-pune",
+      "claim": "A video shows currency notes scattered and swept up at the wedding of Bihar MLA Anant Singh's daughter in Mokama.",
+      "status": "false",
+      "category": "society",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News ran reverse searches on the frames and found the same clip posted on Instagram on 26 September 2026, weeks before the 25 November 2026 wedding of Shivangi Singh. A police barricade in the frame carries Marathi lettering for Pune city traffic police, and the notes on the ground are printed 'Children Bank of India' with serial number 000000, indicating play money from a Pune festival procession.",
+      "original_source": "Social media posts and news reports",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Bihar) / India (Maharashtra)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "No, viral video of scattered currency notes is not from Anant Singh daughter’s wedding",
+          "url": "https://www.altnews.in/old-video-shared-as-media-outlets-claim-money-was-swept-at-anant-singhs-daughters-wedding"
+        }
+      ]
+    },
+    {
+      "id": "oct-8-protest-5000-passengers-rti",
+      "claim": "More than 5,000 passengers missed trains from New Delhi station because of the 8 October 2026 Congress-led protest against the Chief Election Commissioner.",
+      "status": "misleading",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "The figure was repeated by several Indian outlets after the protest against Chief Election Commissioner Gyanesh Kumar. Alt News filed a Right to Information query with Northern Railway, which replied that no tool exists in its system to record travellers who booked tickets from a station but did not board, so the requested information could not be provided. Alt News noted the reply does not mean passengers faced no inconvenience.",
+      "why_misleading": "A precise passenger count is presented as official when the Railways keeps no station-wise record of ticket-holders who do not travel, so no published data supports the number.",
+      "original_source": "Reports citing an unspecified official figure",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Delhi)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "5000 passengers missed trains due to Oct 8 Congress protest? Railways has no such data, reveals RTI",
+          "url": "https://www.altnews.in/did-5000-passengers-miss-trains-due-to-congress-protest-railway-has-no-such-data"
+        }
+      ]
+    },
+    {
+      "id": "ai-video-comedian-attack-burqa-claim",
+      "claim": "A video shows a Muslim man attacking a woman on stage in the United States for not wearing a burqa.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News matched the attacker's face, clothing and movements to footage of the assault on Chilean stand-up comedian Luis Slimming at Hotel Antay in Arica, Chile on 12 November 2026, published by The Clinic and reported by The Free Press Journal. The woman on stage and the altered setting appear only in the manipulated version, which Hive Moderation scored 64% likely AI-generated.",
+      "original_source": "Posts on X",
+      "fact_checker": "Alt News",
+      "geo_scope": "Chile",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "AI-manipulated video falsely shared as Muslim man attacking woman in US for not wearing burqa",
+          "url": "https://www.altnews.in/ai-manipulated-video-falsely-shared-as-muslim-man-attacking-woman-in-us-for-not-wearing-burqa"
+        }
+      ]
+    },
+    {
+      "id": "marathi-film-janak-molestation-clip",
+      "claim": "A video shows a woman on a bus deliberately pressing against a man to manufacture a molestation accusation.",
+      "status": "false",
+      "category": "crime",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News found the same visuals in the trailer of the Marathi film 'Janak', uploaded to the Marathi Cineyug YouTube channel on 14 October 2026, and a poster announcing the film's release appears in the final frame of the viral clip. The actress in the scene has posted behind-the-scenes stills with the actor standing beside her. Men's rights accounts, including Barkha Trehan and Deepika Narayan Bhardwaj, had shared it as a real incident.",
+      "original_source": "Posts on X and Instagram",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Maharashtra)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Movie clip falsely shared as footage of woman ‘manufacturing’ molestation case",
+          "url": "https://www.altnews.in/movie-clip-falsely-shared-as-footage-of-woman-manufacturing-molestation-case"
+        }
+      ]
+    },
+    {
+      "id": "crpf-sdg-dumper-clip-doctored",
+      "claim": "A video shows a senior CRPF officer saying the bodies of slain Jammu and Kashmir police personnel were carried in a dumper because military helicopters were not used.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Alt News compared the 18-second clip with the original ANI footage from 16 November 2026, in which Srinagar Sector CRPF special director-general Sandeep Khirwar pays tribute to the sub-inspectors killed in Kishtwar, and found no such statement and a mismatch between his lip movements and the audio; Hive Moderation flagged the speech as likely AI-generated. Srinagar Sector CRPF stated on 17 November 2026 that the video was digitally manipulated and the remarks fabricated.",
+      "original_source": "Posts on X and WhatsApp",
+      "fact_checker": "Alt News",
+      "geo_scope": "India (Jammu & Kashmir)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Alt News",
+          "title": "Slain J&K policemen carried in dumper: Top CRPF official’s video doctored",
+          "url": "https://www.altnews.in/slain-jk-policemen-carried-in-dumper-top-crpf-officials-video-doctored"
+        }
+      ]
+    },
+    {
+      "id": "abhinav-bindra-ai-investment-scam-ads",
+      "claim": "News reports say Olympian Abhinav Bindra was attacked after announcing an AI-powered investment platform.",
+      "status": "false",
+      "category": "scam",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker found the purported Times of India article does not exist on the outlet's platforms, that Sightengine and Hive Moderation both flagged the promotional images as likely AI-generated, and that the links embedded in the reports redirect to unverified investment websites. Bindra denied both the attack and any association with such a platform.",
+      "original_source": "Targeted advertisements on Meta platforms",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Scam Alert! Viral ‘Reports’ On Abhinav Bindra Launching AI Investment Platform Are Fake",
+          "url": "https://newschecker.in/fact-check/scam-alert-viral-reports-on-abhinav-bindra-launching-ai-investment-platform-are-fake"
+        }
+      ]
+    },
+    {
+      "id": "kanimozhi-delimitation-old-video",
+      "claim": "A video shows DMK MP Kanimozhi opposing the revised Delimitation Bill in December 2026.",
+      "status": "misleading",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker found the identical speech on the Sansad TV YouTube channel dated 17 April 2026 and on The Indian Express YouTube channel from the same day. It recirculated as fresh after the Lok Sabha passed the 132nd Constitution Amendment Bill on 1 December 2026.",
+      "why_misleading": "The speech is genuine but was delivered during an earlier sitting in April 2026, months before the revised bill came to a vote, so the clip is not evidence of the DMK's position on the December 2026 bill.",
+      "original_source": "Social media clips of a parliamentary speech",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (New Delhi)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "DMK Takes ‘Shocking U-Turn’? Old Video Shared As Showing MP Kanimozhi Opposing Revised Delimitation Bill",
+          "url": "https://newschecker.in/fact-check/dmk-takes-shocking-u-turn-old-video-shared-as-showing-mp-kanimozhi-opposing-revised-delimitation-bill"
+        }
+      ]
+    },
+    {
+      "id": "vijay-portrait-demolition-old-video",
+      "claim": "A video shows Hindus demolishing a concrete structure carrying a portrait of Tamil Nadu chief minister Joseph Vijay and a TVK flag during the Karthigai Deepam row.",
+      "status": "misleading",
+      "category": "communal",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker traced the clip to a Facebook post by the page TrendGlitz dated 26 June 2025 and to the same footage on ABP Nadu's YouTube channel from that day, captioned as the demolition of a TVK flag pole. Both predate the November-December 2026 Karthigai Deepam controversy.",
+      "why_misleading": "The demolition happened, but the footage is 17 months older than the controversy it is attached to, and the original reporting describes a party flag pole, not a communal attack on the chief minister's portrait.",
+      "original_source": "Posts on social media",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (Tamil Nadu)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Karthigai Deepam Row: Old Video Shared As Tamil Nadu CM Vijay’s Portrait Being Demolished By Hindus",
+          "url": "https://newschecker.in/fact-check/karthigai-deepam-row-old-video-shared-as-tamil-nadu-cm-vijays-portrait-being-demolished-by-hindus"
+        }
+      ]
+    },
+    {
+      "id": "tamil-nadu-police-firing-claimed-riots",
+      "claim": "Videos show police in Tamil Nadu firing on Muslims during communal clashes over the Karthigai Deepam row, killing 10 people.",
+      "status": "false",
+      "category": "communal",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker found no credible reporting of communal riots, clashes or killings in Tamil Nadu linked to the controversy. It traced the firing footage to a Mohona TV report from Bangladesh dated 17 November 2026 showing workers protesting, with Bangla lettering visible in the clip, and traced the second video, of a saffron-flag procession, to an X post from February 2025 connected with an unrelated incident.",
+      "original_source": "Posts on social media",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (Tamil Nadu)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Karthigai Deepam Row: Unrelated Footage Shared To Falsely Claim Communal Clashes In Tamil Nadu",
+          "url": "https://newschecker.in/fact-check/karthigai-deepam-row-unrelated-footage-shared-to-falsely-claim-communal-clashes-in-tamil-nadu"
+        }
+      ]
+    },
+    {
+      "id": "bisleri-declared-unfit-drinking-water",
+      "claim": "Bisleri packaged drinking water has been declared unfit for consumption and banned.",
+      "status": "misleading",
+      "category": "health",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker read the FSSAI findings behind the claim: a single sample from one batch manufactured at the company's Goa plant was non-compliant, and the prohibition of sale was directed specifically at batch GO270. The regulator's wording does not extend the finding to the brand's other batches or plants.",
+      "why_misleading": "A batch-specific non-compliance finding is generalised into a claim that the entire brand has been declared unsafe, which neither the test count nor the prohibition order supports.",
+      "original_source": "Posts on social media",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Has Bisleri Been Declared Unfit For Drinking? Here’s What We Found",
+          "url": "https://newschecker.in/fact-check/has-bisleri-been-declared-unfit-for-drinking-heres-what-we-found"
+        }
+      ]
+    },
+    {
+      "id": "bhagwant-mann-aircraft-stairs-ai-video",
+      "claim": "A video shows Punjab chief minister Bhagwant Mann stumbling while boarding an aircraft.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "Newschecker found no credible report of such an incident and matched the aircraft and staircase to footage of US president Joe Biden tripping while boarding Air Force One in March 2021. Hive Moderation scored the clip 89% likely to contain AI-generated or deepfake content, NVIDIA's synthetic video detector flagged it as likely synthetic, and the Deepfakes Analysis Unit reached the same conclusion.",
+      "original_source": "Posts on social media",
+      "fact_checker": "Newschecker",
+      "geo_scope": "India (Punjab)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "Newschecker",
+          "title": "Viral Video Purporting To Show Bhagwant Mann Stumbling While Boarding Plane Is Not Real",
+          "url": "https://newschecker.in/fact-check/viral-video-purporting-to-show-bhagwant-mann-stumbling-while-boarding-plane-is-not-real"
+        }
+      ]
+    },
+    {
+      "id": "rahul-gandhi-press-meet-face-swap",
+      "claim": "A video shows opposition leader Rahul Gandhi breaking down in tears while speaking to journalists.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM traced the clip to a post shared by the BJP Puducherry official X handle on 16 November 2026, where the longer video carried an 'AI Generated' watermark in the bottom-right corner that was cropped out of the version that spread; the underlying footage shows a film producer breaking down during the making of the Tamil film Black Gold in November 2026.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Face Swapped Video Shared As Rahul Gandhi Breaking Down During Press Meet | BOOM",
+          "url": "https://www.boomlive.in/fact-check/face-swapped-video-shared-as-rahul-gandhi-breaking-down-during-press-meet-32521"
+        }
+      ]
+    },
+    {
+      "id": "eu-ambassador-paquet-deepfake-indians",
+      "claim": "A video shows the European Union envoy to India accusing Indians of fraud and immigration abuse.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM reviewed the original ANI interview with ambassador Didier Paquet and found no such remarks in it. ANI told BOOM it had not published the viral clip and called it an AI-generated fake, and the Deploy Detect tool flagged the video as manipulated by AI.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Deepfake Shared As EU Envoy Accusing Indians Of Fraud And Immigration Abuse | BOOM",
+          "url": "https://www.boomlive.in/fact-check/deepfake-shared-as-eu-envoy-accusing-indians-of-fraud-and-immigration-abuse-32614"
+        }
+      ]
+    },
+    {
+      "id": "rahul-gandhi-flight-vacation-claim",
+      "claim": "A video shows Rahul Gandhi flying abroad on vacation after the Rajya Sabha passed the Delimitation (Second) Bill on 3 December 2026.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM established that the footage was shot aboard a flight from Dubai to New York on 17 November 2026, more than two weeks before the bill passed the upper house, so the clip predates the event it is said to respond to. BOOM's own ClaimReview rating for this claim is False.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (New Delhi)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Delimitation Bill: Old Video Of Rahul Gandhi In Flight Viral With False Vacation Claim | BOOM",
+          "url": "https://www.boomlive.in/fact-check/delimitation-bill-old-video-of-rahul-gandhi-in-flight-viral-with-false-vacation-claim-32620"
+        }
+      ]
+    },
+    {
+      "id": "republic-tv-putin-body-double-clip",
+      "claim": "A video shows Republic TV reporting that Pakistan prime minister Shehbaz Sharif met Vladimir Putin's body double.",
+      "status": "false",
+      "category": "world",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM compared the clip with the original Republic TV broadcast from 2025 and found that the opening visuals of Sharif and Putin appear nowhere in it, while the narration is lifted from the 16:46 mark of that report. The same fabricated bulletin also circulated in December 2025.",
+      "original_source": "Edited clips on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "Russia / Pakistan",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Video Of Indian Media Reporting On Sharif Meeting Putin",
+          "url": "https://www.boomlive.in/fact-check/video-of-indian-media-reporting-on-sharif-meeting-putins-body-double-is-edited-32619"
+        }
+      ]
+    },
+    {
+      "id": "monkey-dancing-ayodhya-ram-mandir-ai",
+      "claim": "A video shows a monkey dancing in front of the deity at the Ayodhya Ram Mandir.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM found visual errors typical of generated video, detection models that scored the clip as AI-generated, and an Instagram account that posts similar fictional devotional animal clips. A priest at the Ram Temple told BOOM the incident did not happen.",
+      "original_source": "Short-video posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (Uttar Pradesh)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Viral Video Of Monkey Dancing At Ayodhya Ram Mandir Is AI-Generated | BOOM",
+          "url": "https://www.boomlive.in/fact-check/ai-video-monkey-dancing-aarti-ayodhya-ram-temple-fact-check-32618"
+        }
+      ]
+    },
+    {
+      "id": "nagesh-kapoor-op-sindoor-deepfake",
+      "claim": "A video shows former IAF vice chief Air Marshal Nagesh Kapoor admitting that India lost military jets during the May 2025 India-Pakistan conflict.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM compared the viral clip with the original interview, in which Kapoor describes IAF strikes on terror infrastructure and several Pakistani military installations and makes no admission about Indian losses. Deploy Detect flagged the viral video as manipulated using AI.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Deepfake Shared As Ex-IAF Vice Chief Admitting Jet Losses During Op Sindoor | BOOM",
+          "url": "https://www.boomlive.in/fact-check/deepfake-shared-as-ex-iaf-vice-chief-admitting-jet-losses-during-op-sindoor-32609"
+        }
+      ]
+    },
+    {
+      "id": "ajit-doval-csc-deepfake-pakistan-china",
+      "claim": "A video shows national security adviser Ajit Doval praising a Pakistan-China space partnership and criticising US tariffs on India.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM reviewed Doval's original address at the Colombo Security Conclave and found no such remarks about Pakistan's space ties with China or about US tariffs, while audio analysis indicated the viral clip's speech was likely AI-generated.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Deepfake Of Ajit Doval Praises Pakistan-China Space Partnership | BOOM",
+          "url": "https://www.boomlive.in/fact-check/deepfake-of-ajit-doval-praises-pakistan-china-space-partnership-32590"
+        }
+      ]
+    },
+    {
+      "id": "nitin-nabin-sco-pakistan-china-deepfake",
+      "claim": "A video shows BJP president Nitin Nabin saying China pressured India to invite Pakistan to the SCO summit.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM reviewed the full 37-second source address from Nabin's 22 November 2026 event in Chandigarh and found no such statement, and an AI audio detection tool confirmed the viral clip's audio as a deepfake.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (Chandigarh)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "BJP Chief Nitin Nabin Did Not Say China Forced India To Invite Pakistan To SCO Summit | BOOM",
+          "url": "https://www.boomlive.in/fact-check/bjp-chief-nitin-nabin-did-not-say-china-forced-india-to-invite-pakistan-to-sco-summit-32531"
+        }
+      ]
+    },
+    {
+      "id": "surat-murder-accused-parade-shared-as-kurla",
+      "claim": "A video shows Mumbai police parading the minors accused of assaulting a couple in Kurla.",
+      "status": "false",
+      "category": "crime",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "BOOM compared the police insignia on the uniforms in the clip with those of Mumbai Police and found they do not match; the footage shows Surat police escorting accused in a murder case in Gujarat, unrelated to the Kurla assault.",
+      "original_source": "Posts on social media",
+      "fact_checker": "BOOM",
+      "geo_scope": "India (Maharashtra)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "BOOM",
+          "title": "Gujarat Video Shared As Minors In Kurla Assault Case Being Paraded | BOOM",
+          "url": "https://www.boomlive.in/fact-check/gujarat-video-shared-as-minors-in-kurla-assault-case-being-paraded-32530"
+        }
+      ]
+    },
+    {
+      "id": "stalin-delimitation-protest-videos-old",
+      "claim": "Videos show protests against Tamil Nadu chief minister MK Stalin for supporting the Delimitation Bill.",
+      "status": "false",
+      "category": "politics",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "The Quint traced both clips to recordings made before the bill was passed and found neither shows a protest against Stalin over his party's support for the Delimitation (Second) Bill.",
+      "original_source": "Posts on social media",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India (Tamil Nadu)",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "These Visuals Don’t Show Protest Against Stalin for Supporting Delimitation Bill",
+          "url": "https://www.thequint.com/news/webqoof/viral-videos-are-not-recent-ones-showing-protest-against-stalin-over-delimitation-bill-fact-check"
+        }
+      ]
+    },
+    {
+      "id": "shaktisinh-gohil-china-occupation-deepfake",
+      "claim": "A video shows Congress MP Shaktisinh Gohil saying the BJP is hiding the truth about China secretly occupying 200 km of territory.",
+      "status": "false",
+      "category": "ai-media",
+      "added_date": "2026-12-04",
+      "review_date": "2026-12-04",
+      "explanation": "The Quint found no record of Gohil making the statement, which also covers the Tejas aircraft, and ran the clip through the Hiya deepfake voice detector, which flagged the audio as AI-generated speech.",
+      "original_source": "Posts on social media",
+      "fact_checker": "The Quint WebQoof",
+      "geo_scope": "India",
+      "archived": false,
+      "evidence": [
+        {
+          "source": "The Quint WebQoof",
+          "title": "Did Shaktisinh Gohil Say That BJP Is ‘Hiding Truth’ About Chinese Occupation? No",
+          "url": "https://www.thequint.com/news/webqoof/shaktisinh-gohil-didnt-say-that-bjp-is-hiding-truth-about-china-occupation-fact-check"
         }
       ]
     }
